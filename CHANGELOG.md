@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.4.1
+
+- Fixed the number at the top of each bar under Development sliders being hard to read once the bar filled up behind it
+
 ## 1.4.0
 
 - Under Internal final score, a new bar fills toward 10 in the score's color, with a mark at 9

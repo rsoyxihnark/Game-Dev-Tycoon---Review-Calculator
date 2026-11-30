@@ -256,6 +256,11 @@
   }
   #o_dist .dist-bar:hover { filter: brightness(1.18); }
   [data-allocseg] { transition: width 0.18s ease; box-shadow: inset 0 1px 0 rgba(255,255,255,0.28); }
+  .bar-label {
+    z-index: 1; padding: 1px 6px; border-radius: 999px; line-height: 1.25;
+    background: rgba(11,13,19,0.82); border: 1px solid rgba(255,255,255,0.1);
+    box-shadow: 0 1px 4px rgba(0,0,0,0.45); font-variant-numeric: tabular-nums; white-space: nowrap;
+  }
 
   .modal-bg {
     position: fixed; inset: 0; background: rgba(0,0,0,0.7);
